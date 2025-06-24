@@ -90,7 +90,7 @@ Factory reset → Format data → Type "yes"
 
 ---
 
-### 1. **NikGapps-go-arm64-15-20250611-signed.zip**
+1. **NikGapps-go-arm64-15-20250611-signed.zip**
 
 * **Size:** 188.5 MB
 * **Type:** Minimal for low-end devices
