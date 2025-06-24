@@ -1,5 +1,5 @@
+## 📲 Installation Guide – crDroid 11.0 for Redmi Note 11 (spes)
 ````markdown
-📲 Installation Guide – crDroid 11.0 for Redmi Note 11 (spes)
 
 
 🛠️ Build Info
@@ -86,16 +86,20 @@ Factory reset → Format data → Type "yes"
 | 🧩 Recovery (Optional)   | [crDroid Recovery – spes](https://github.com/Jingexz01/Unoffical_Redmi_Note_11_crDroid/releases) |
 | 🅶 GApps (Optional)       | [NikGApps](https://sourceforge.net/projects/nikgapps/files/Releases/Android-15/11-Jun-2025/) |
 
-## If you are confused on what NikGApps to download then here is your guide.
+## NikGapps Variants (Android 15 - arm64 - 2025-06-11)
 
-1. **NikGapps-go-arm64-15-20250611-signed.zip**
-- Size: 188.5 MB
-- Type: Minimal for low-end devices
-- Description:
-- Designed for Android Go or low-RAM devices.
-- Includes only essential Google apps and services for functionality.
-- Focuses on speed and lightness—ideal for performance-limited devices.
-- Usually includes: Play Store, Google Play Services, Setup Wizard.
+---
+
+### 1. **NikGapps-go-arm64-15-20250611-signed.zip**
+
+* **Size:** 188.5 MB
+* **Type:** Minimal for low-end devices
+* **Description:**
+
+  * Designed for Android Go or low-RAM devices.
+  * Includes only essential Google apps and services for functionality.
+  * Focuses on speed and lightness — ideal for performance-limited devices.
+  * Usually includes: Play Store, Google Play Services, Setup Wizard.
 
 ---
 
