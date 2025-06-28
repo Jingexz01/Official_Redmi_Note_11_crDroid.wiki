@@ -4,7 +4,7 @@
 
 🛠️ Build Info
  
-> Build Type: Unofficial  
+> Build Type: Monthly 
 > crDroid Version: 11.0  
 > Device: Xiaomi Redmi Note 11 (spes)  
 > Maintainer: Jingexz01  
@@ -12,8 +12,7 @@
 
 
 ⚠️ Disclaimer
-
-> This is an unofficial build of crDroid.  
+  
 > Flash at your own risk.  
 > I am not responsible for bricked devices, data loss, or any damage caused.
 
@@ -46,7 +45,7 @@ fastboot reboot recovery
 In recovery:
 
 ```
-Factory reset → Format data → Type "yes"
+Factory reset → Format data/Factory Reset → Tap "yes"
 ```
 
 ---
@@ -57,8 +56,8 @@ Factory reset → Format data → Type "yes"
 * In crDroid Recovery:
 
   * `Apply update`
-  * Select the `.zip` file
-  * Confirm and flash
+  * In your computer either cmd or terminal do **adb sideload <filename>.zip** Examples: adb sideload crdroid11.6-spes.zip
+  * Click enter and wait for flash to finish.
 
 ---
 
