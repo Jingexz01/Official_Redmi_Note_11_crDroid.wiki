@@ -56,15 +56,15 @@ Factory reset → Format data/Factory Reset → Tap "yes"
 * In crDroid Recovery:
 
   * `Apply update`
-  * In your computer either cmd or terminal do **adb sideload <filename>.zip** Examples: adb sideload crdroid11.6-spes.zip
+  * In your computer either cmd or terminal do **adb sideload filename.zip** Example: adb sideload crdroid11.6-spes.zip
   * Click enter and wait for flash to finish.
 
 ---
 
 ### Step 4: Flash GApps (Optional)
 
-* Only if you're using a **GApps** variant
-* Flash GApps `.zip` immediately **after ROM**, without reboot
+* Only if you want to use Google Apps
+* Flash GApps `.zip` immediately **after ROM**, without reboot. But when asked to reboot to recovery then you can, after that you can click `Apply update` and proceed with `adb sideload gapps.zip` depending on what the filename of your gapps zip file is.
 
 ---
 
