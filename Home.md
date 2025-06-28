@@ -1,14 +1,14 @@
-## 📲 Installation Guide – crDroid 11.0 for Redmi Note 11 (spes)
+## 📲 Installation Guide – crDroid 11.6 for Redmi Note 11 (spes)
 ````markdown
 
 
 🛠️ Build Info
  
 > Build Type: Monthly 
-> crDroid Version: 11.0  
+> crDroid Version: 11.6  
 > Device: Xiaomi Redmi Note 11 (spes)  
 > Maintainer: Jingexz01  
-> Build Date: 2025-06-24  
+> Build Date: 2025-06-28  
 
 
 ⚠️ Disclaimer
