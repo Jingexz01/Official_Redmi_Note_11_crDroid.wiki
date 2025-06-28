@@ -56,7 +56,13 @@ Factory reset → Format data/Factory Reset → Tap "yes"
 * In crDroid Recovery:
 
   * `Apply update`
-  * In your computer either cmd or terminal do **adb sideload filename.zip** Example: adb sideload crdroid11.6-spes.zip
+  * In your computer either cmd or terminal do **adb sideload filename.zip** 
+
+Example: 
+
+```
+adb sideload crDroidAndroid-15.0-20250628-spes-v11.6.zip
+```
   * Click enter and wait for flash to finish.
 
 ---
